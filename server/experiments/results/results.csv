@@ -1,0 +1,5 @@
+strategy,meanAnnualCost,meanProviderRating,meanSavingsVsRandomPct,profiles
+cost-only,442.9,3.364,4.89,227
+rating-only,487.54,4.231,-3.68,227
+weighted,442.9,3.364,4.89,227
+topsis,487.54,4.231,-3.68,227

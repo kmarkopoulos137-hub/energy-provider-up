@@ -1,0 +1,107 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10, 15, 30, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.7rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text);
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+.brand-bolt { filter: drop-shadow(0 0 6px rgba(34, 211, 238, 0.6)); }
+.brand-accent {
+  background: var(--accent-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  flex: 1;
+}
+.nav-links a {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  text-decoration: none !important;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+.nav-links a:hover { color: var(--text); background: var(--surface-hover); }
+.nav-links a.active { color: var(--accent); background: rgba(34, 211, 238, 0.1); }
+
+.nav-spacer { flex: 1; }
+
+.nav-cta {
+  background: var(--accent-grad);
+  color: #04121a !important;
+  font-weight: 700 !important;
+}
+.nav-cta:hover { filter: brightness(1.08); background: var(--accent-grad) !important; }
+.nav-cta.active { color: #04121a !important; }
+
+.nav-user { display: inline-flex; align-items: center; gap: 0.5rem; }
+.nav-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--accent-grad);
+  color: #04121a;
+  font-weight: 800;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-logout { padding: 0.35rem 0.9rem; font-size: 0.85rem; }
+
+.nav-burger {
+  display: none;
+  background: none;
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  font-size: 1.1rem;
+  border-radius: 8px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+@media (max-width: 860px) {
+  .nav-burger { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    background: rgba(10, 15, 30, 0.97);
+    border-bottom: 1px solid var(--border);
+    padding: 0.8rem 1.2rem 1.2rem;
+    gap: 0.4rem;
+  }
+  .nav-links.open { display: flex; }
+  .nav-spacer { display: none; }
+}

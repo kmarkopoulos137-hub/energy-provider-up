@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-07-10T18:52:25.843Z",
+  "profiles": 300,
+  "results": [
+    {
+      "strategy": "cost-only",
+      "meanAnnualCost": 442.9,
+      "meanProviderRating": 3.364,
+      "meanSavingsVsRandomPct": 4.89,
+      "profiles": 227
+    },
+    {
+      "strategy": "rating-only",
+      "meanAnnualCost": 487.54,
+      "meanProviderRating": 4.231,
+      "meanSavingsVsRandomPct": -3.68,
+      "profiles": 227
+    },
+    {
+      "strategy": "weighted",
+      "meanAnnualCost": 442.9,
+      "meanProviderRating": 3.364,
+      "meanSavingsVsRandomPct": 4.89,
+      "profiles": 227
+    },
+    {
+      "strategy": "topsis",
+      "meanAnnualCost": 487.54,
+      "meanProviderRating": 4.231,
+      "meanSavingsVsRandomPct": -3.68,
+      "profiles": 227
+    }
+  ],
+  "comparison": {
+    "top1AgreementWeightedVsTopsisPct": 0,
+    "meanKendallTauWeightedVsTopsis": -0.6681,
+    "comparedProfiles": 227
+  }
+}

@@ -1,0 +1,24 @@
+/* client/src/App.css
+   Οι βασικοί κανόνες (body, φόρμες, κουμπιά, κάρτες) ζουν πλέον στο theme.css.
+   Εδώ μένουν μόνο συμπληρωματικοί κανόνες συμβατότητας. */
+
+.container {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.header {
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.content {
+  padding: 1rem 2rem 2rem;
+}
